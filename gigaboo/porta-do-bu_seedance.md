@@ -100,7 +100,7 @@ AUDIO
 On-set sound only: footsteps on wood, sheet stretching, a soft fabric snap, the howl and its muffled end, wings, the doorknob's snore. No music, no score. No subtitles, no on-screen text or graphics.
 
 POSITIVE LOCKS
-@gigi keeps the flashlight in her right hand. Staircase rises left to right; moonlight from frame left. One speaker at a time.
+@gigi climbs upward the whole time, the purple door always above her at the top of the stairs, the monsters a few steps below or beside her. @gigi keeps the flashlight in her right hand. Staircase rises left to right; moonlight from frame left. One speaker at a time.
 ```
 
 ---
