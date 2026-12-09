@@ -5,7 +5,7 @@
 **Ordem sugerida de geração:** **C → A → B → D → E**. A parte C é curta, com 2 personagens, e valida a voz e o visual da Gigi. A parte D (o relógio e o grupo inteiro) é a mais difícil, por isso fica por último.
 
 **Decisões de direção, para você confirmar:**
-- **Estilo:** o visual de livro ilustrado com lápis de cor vem do seu briefing e substitui o fotorrealismo padrão da skill.
+- **Estilo:** animação 3D com mundo têxtil feito à mão (bouclé, tricô, feltro, gaze de linho), seguindo os character sheets. Isso substitui o lápis de cor do briefing.
 - **Travelling lateral:** foi mantido na ponte (quadro 03) porque o briefing pede. Nas outras cenas, a câmera só se move em profundidade.
 - **Som:** só o som do set (o relógio, os rangidos, os passos). Sem trilha, porque a música entra na pós, junto com a vinheta Gigaboo.
 - **Badaladas:** a 1ª cai em 01:03 e a 12ª em 01:24, exatamente no "Bu". Todo o relógio cabe na parte D, para não quebrar o ritmo entre gerações.
@@ -20,7 +20,7 @@ SCENE CONTEXT
 24-second animated short-film moment, night. A small girl walks alone through a moonlit pine forest, discovers a castle, runs across a stone bridge, enters its great hall, and accepts a playful bet from a witch at the top of a curved staircase. Intention: curiosity growing into a confident smile. Nobody performs for the camera.
 
 ACTIVE REFERENCES
-@gigi — small, curious, brave girl; wavy honey-blonde hair with bangs, aqua-blue eyes, mustard bomber jacket with a rocket patch on the chest, cream pleated skirt, brown boots, small flashlight with a warm golden beam in her right hand; clear, calm, playful voice. @bruxa — friendly witch, tall pointed hat, dark violet dress, mischievous grin; soft conspiratorial voice. @castelo provides the castle exterior, bridge and gate; @salao-escada provides the great hall and the curved staircase rising from left to right to a purple door on the top landing. All 100% match their references; do not take a sheet's gray backdrop or panel layout.
+@gigi — small, curious, brave girl; wavy honey-blonde hair with blunt bangs and one curl on top, grey-blue eyes, rosy cheeks; coral-pink bouclé bomber with dark-brown wavy trim on the sleeves, striped cream-and-brown ribbed collar and cuffs, a dark-brown 'G' stitched on the back; cream pleated skirt, charcoal tights, striped socks, cream Mary Janes; a small flashlight with a warm golden beam in her right hand; clear, calm, playful voice. @bruxa — little grandmotherly witch, silver curly hair, green eyes, a soft knowing smile; felted burgundy wide-brim hat with a curling tip, chunky cable-knit burgundy cardigan with pom buttons, plum felt skirt, taupe suede boots; soft, conspiratorial voice. @castelo provides the castle exterior, bridge and gate; @salao-escada provides the great hall and the curved staircase rising from left to right to a purple door on the top landing. All 100% match their references; do not take the sheets' gray backdrop or panel layout.
 
 FIRST FRAME / LOCATION
 Low wide at @gigi's eye height between towering blue pines, moonlight entering from frame left, her golden beam bobbing ahead, camera on the shadow side.
@@ -33,7 +33,7 @@ FORMAT MODE — timed multishot, cuts only at the stated seconds, the camera doe
 3.0s HARD CUT
 3.0s to 6.0s — 47° over @gigi's shoulder: her hand pushes a branch aside, revealing the castle with golden windows and a lit tower clock face; the gate swings with a second <creak>; reverse 29° close: she smiles.
 6.0s HARD CUT
-6.0s to 9.0s — 63° lateral track left to right: @gigi runs across the stone bridge, the beam leaping stone to stone, boots echoing under the entrance arch.
+6.0s to 9.0s — 63° lateral track left to right: @gigi runs across the stone bridge, the beam leaping stone to stone, shoes echoing under the entrance arch.
 9.0s HARD CUT
 9.0s to 12.0s — 63° from inside the dark hall, cut on her push: the gate opens toward camera, a stripe of moonlight unrolls across the floor from the left, @gigi steps over the threshold and looks up.
 12.0s HARD CUT
@@ -48,10 +48,10 @@ LIGHTING
 Cool 8500K moonlight from frame left; warm 3200K flashlight and window glow as the only warm sources; soft-edged shadows.
 
 STYLE
-Animated children's picture book come to life: hand-drawn 2D characters with soft colored-pencil texture on every surface — pencil grain on skin, the weave of the mustard bomber, wood grain on the stairs, paper tooth in the night sky. Cool blue-violet moonlit palette against warm golden pools of light, shallow depth of field, slight chromatic aberration at the edges, fine grain, natural motion blur. Friendly round monsters.
+Ultra-detailed 3D animated feature with a handmade textile world, photoreal texture on cartoon performance: bouclé loops, cable knit, felted wool, linen gauze, fluffy fur, pore-level skin, wood grain on the stairs, dust in the moonbeams. Cool blue-violet moonlit palette against warm golden pools of light, shallow depth of field, slight chromatic aberration at the edges, fine grain, natural motion blur. Friendly, soft, round characters.
 
 AUDIO
-On-set sound only: crickets, creaks, boots on stone, echo, the doorknob's soft snore, the flashlight click. No music, no score. No subtitles, no on-screen text or graphics.
+On-set sound only: crickets, creaks, shoes on stone, echo, the doorknob's soft snore, the flashlight click. No music, no score. No subtitles, no on-screen text or graphics.
 
 POSITIVE LOCKS
 @gigi keeps the flashlight in her right hand throughout. Moonlight always from frame left; the staircase always rises left to right; the purple door always on the top landing, frame right. One speaker at a time.
@@ -66,7 +66,7 @@ SCENE CONTEXT
 24-second animated short-film moment, night, inside the castle's great hall. @gigi has just accepted the witch's bet and climbs the curved staircase; two monsters try to scare her and fail comically. Intention: comedy, with @gigi calm and amused. Carry-over: flashlight on in her right hand, the purple door's knob still snoring above.
 
 ACTIVE REFERENCES
-@gigi — small, curious, brave girl; wavy honey-blonde hair with bangs, aqua-blue eyes, mustard bomber jacket with a rocket patch, cream pleated skirt, brown boots, small flashlight with a warm golden beam in her right hand; clear, calm, playful voice. @fantasma — small ghost in a white bedsheet with two eye holes; tiny thread of a voice. @lobo — big fluffy wolf, puffed chest, long snout. @morcegos — three round sleepy bats hanging from the ceiling; one speaks, drowsy. @salao-escada provides the hall and staircase rising left to right. All 100% match their references.
+@gigi — small, curious, brave girl; wavy honey-blonde hair with blunt bangs and one curl on top, grey-blue eyes, rosy cheeks; coral-pink bouclé bomber with dark-brown wavy trim on the sleeves, striped cream-and-brown ribbed collar and cuffs, a dark-brown 'G' stitched on the back; cream pleated skirt, charcoal tights, striped socks, cream Mary Janes; a small flashlight with a warm golden beam in her right hand; clear, calm, playful voice. @fantasma — little ghost of cream linen gauze with a wavy hem and two embroidered black oval eyes; tiny thread of a voice. @lobo — lanky grey wolf, bushy dark brows, brown eyes, cream shirt with rolled sleeves, dark-green cable-knit vest with wooden buttons, brown tweed shorts, bushy tail; deep, eager voice. @morcegos — three fluffy plum bats with huge pink-lined ears, cream bellies and heavy-lidded sleepy eyes; one speaks, drowsy. @salao-escada provides the hall and staircase rising left to right. All 100% match their references; do not take the sheets' gray backdrop or panel layout.
 
 FIRST FRAME / LOCATION
 Side medium on the staircase, @gigi climbing left to right, moonlight from frame left, camera on the shadow side.
@@ -77,11 +77,11 @@ A held camera, not a mounted one: it breathes. It moves only in depth — pushes
 FORMAT MODE — timed multishot, cuts only at the stated seconds, the camera does not cut on its own. Language: Brazilian Portuguese, natural Brazilian delivery.
 0.0s to 4.0s — 47° side medium: @gigi climbs; behind her @fantasma raises his arms, puffs up and tries to float; the sheet stretches tight and stops him.
 4.0s HARD CUT
-4.0s to 6.0s — 12° insert, locked: the bedsheet's hem pinned under @gigi's brown boot, cotton weave and pencil grain.
+4.0s to 6.0s — 12° insert, locked: the linen-gauze hem pinned under @gigi's cream Mary Jane, loose linen weave and a stitched seam.
 6.0s HARD CUT
 6.0s to 11.0s — 47° side medium: @gigi lifts her foot, waits while @fantasma straightens his sheet, looks over her shoulder. @gigi (helping, kind; matter-of-fact, small pause): {Pronto. Agora dá.} @fantasma (trying his best; a thread of voice): {Bu.} She keeps climbing; the doorknob snores above.
 11.0s HARD CUT
-11.0s to 16.0s — 84° low angle from the step: two furry ears rise over the next step; @lobo looms, stands as tall as three girls stacked, puffs his chest, raises his snout and begins a long <howl>; three @morcegos blink awake on the ceiling.
+11.0s to 16.0s — 84° low angle from the step: two furry ears rise over the next step; @lobo looms twice her height from the low angle, puffs his chest, raises his snout and begins a long <howl>; three @morcegos blink awake on the ceiling.
 16.0s HARD CUT
 16.0s to 21.0s — 29° close on @lobo's snout: a bat drops onto it and folds a wing over his mouth. One bat (drowsy, annoyed; sleepy whisper): {Shhh.} The howl ends muffled behind the wing: <mmmm>.
 21.0s HARD CUT
@@ -94,7 +94,7 @@ LIGHTING
 Cool 8500K moonlight from frame left; warm 3200K flashlight as the only warm source; soft-edged shadows.
 
 STYLE
-Animated children's picture book come to life: hand-drawn 2D characters with soft colored-pencil texture on every surface — pencil grain on skin, the weave of the mustard bomber, wood grain on the stairs, paper tooth in the night sky. Cool blue-violet moonlit palette against warm golden pools of light, shallow depth of field, slight chromatic aberration at the edges, fine grain, natural motion blur. Friendly round monsters.
+Ultra-detailed 3D animated feature with a handmade textile world, photoreal texture on cartoon performance: bouclé loops, cable knit, felted wool, linen gauze, fluffy fur, pore-level skin, wood grain on the stairs, dust in the moonbeams. Cool blue-violet moonlit palette against warm golden pools of light, shallow depth of field, slight chromatic aberration at the edges, fine grain, natural motion blur. Friendly, soft, round characters.
 
 AUDIO
 On-set sound only: footsteps on wood, sheet stretching, a soft fabric snap, the howl and its muffled end, wings, the doorknob's snore. No music, no score. No subtitles, no on-screen text or graphics.
@@ -112,7 +112,7 @@ SCENE CONTEXT
 15-second animated short-film moment, night, on the castle's curved staircase. @gigi keeps climbing toward the purple door when a mysterious step-and-drag sound follows her; it turns out to be a zombie's loose slipper. Intention: a small suspense that resolves into a gentle joke. Carry-over: flashlight on in her right hand, silence after the wolf.
 
 ACTIVE REFERENCES
-@gigi — small, curious, brave girl; wavy honey-blonde hair with bangs, aqua-blue eyes, mustard bomber jacket with a rocket patch, cream pleated skirt, brown boots, small flashlight with a warm golden beam in her right hand; clear, calm, playful voice. @zumbi — gentle pale-green zombie, torn clothes, kind face, one oversized slipper loose on his heel; slow, puzzled voice. @salao-escada provides the staircase rising left to right. All 100% match their references.
+@gigi — small, curious, brave girl; wavy honey-blonde hair with blunt bangs and one curl on top, grey-blue eyes, rosy cheeks; coral-pink bouclé bomber with dark-brown wavy trim on the sleeves, striped cream-and-brown ribbed collar and cuffs, a dark-brown 'G' stitched on the back; cream pleated skirt, charcoal tights, striped socks, cream Mary Janes; a small flashlight with a warm golden beam in her right hand; clear, calm, playful voice. @zumbi — small, sleepy green zombie, messy teal hair, heavy-lidded eyes; lilac fleece pajamas with cream piping and a stitched elbow patch, mauve shorts; one big checkered purple-and-yellow quilted slipper on his right foot, the other foot bare; slow, puzzled voice. @salao-escada provides the staircase rising left to right. All 100% match their references; do not take the sheets' gray backdrop or panel layout.
 
 FIRST FRAME / LOCATION
 Medium on @gigi climbing, moonlight from frame left, the dark curve of the stairs behind her, camera on the shadow side.
@@ -125,11 +125,11 @@ FORMAT MODE — timed multishot, cuts only at the stated seconds, the camera doe
 3.0s HARD CUT
 3.0s to 5.0s — 47° over her shoulder: only a silhouette on the stairs below.
 5.0s HARD CUT
-5.0s to 6.0s — 12° insert, locked: her fingers tightening on the flashlight, pencil grain on the metal.
+5.0s to 6.0s — 12° insert, locked: her fingers tightening on the flashlight, brushed metal against the coral bouclé cuff.
 6.0s HARD CUT
 6.0s to 9.0s — 29° medium: @gigi turns and lights up @zumbi; he looks back over his own shoulder too. @zumbi (worried, whispering; slow): {Você ouviu?}
 9.0s HARD CUT
-9.0s to 12.0s — 29° tilt down following the beam along his leg to the oversized slipper hanging off his heel; he takes a test step: <tok… shhff>. Hold the beat.
+9.0s to 12.0s — 29° tilt down following the beam along his leg to the big checkered quilted slipper flopping off his heel, the other foot bare; he takes a test step: <tok… shhff>. Hold the beat.
 12.0s HARD CUT
 12.0s to 15.0s — 29° close on @zumbi: realization, a sheepish shrug. @zumbi (embarrassed discovery; flat, small pause before "Sou eu"): {Ah. Sou eu.} @gigi grins and turns back to the stairs.
 
@@ -140,7 +140,7 @@ LIGHTING
 Cool 8500K moonlight from frame left; warm 3200K flashlight as the only warm source; soft-edged shadows.
 
 STYLE
-Animated children's picture book come to life: hand-drawn 2D characters with soft colored-pencil texture on every surface — pencil grain on skin, the weave of the mustard bomber, wood grain on the stairs, paper tooth in the night sky. Cool blue-violet moonlit palette against warm golden pools of light, shallow depth of field, slight chromatic aberration at the edges, fine grain, natural motion blur. Friendly round monsters.
+Ultra-detailed 3D animated feature with a handmade textile world, photoreal texture on cartoon performance: bouclé loops, cable knit, felted wool, linen gauze, fluffy fur, pore-level skin, wood grain on the stairs, dust in the moonbeams. Cool blue-violet moonlit palette against warm golden pools of light, shallow depth of field, slight chromatic aberration at the edges, fine grain, natural motion blur. Friendly, soft, round characters.
 
 AUDIO
 On-set sound only: the step-and-drag of the slipper, long silences, the creak of a stair. No music, no score. No subtitles, no on-screen text or graphics.
@@ -158,7 +158,7 @@ SCENE CONTEXT
 27-second animated short-film moment, midnight, on the top landing of the castle stairs. @gigi reaches the purple door that only opens when someone gets a scare; the tower clock strikes twelve; the witch gathers every monster behind her for a giant scare, but @gigi spots the trick in the shadows and turns the scare around on them. Intention: suspense building to a whispered punchline. Carry-over: flashlight on in her right hand.
 
 ACTIVE REFERENCES
-@gigi — small, curious, brave girl; wavy honey-blonde hair with bangs, aqua-blue eyes, mustard bomber jacket with a rocket patch, cream pleated skirt, brown boots, small flashlight with a warm golden beam in her right hand; clear, calm, playful voice. @bruxa — friendly witch, tall pointed hat, dark violet dress; soft voice. @fantasma — small white bedsheet ghost. @lobo — big fluffy wolf. @zumbi — gentle pale-green zombie, one oversized slipper. @morcegos — three round bats. @porta-roxa provides the purple door with its sleepy, snoring doorknob on the top landing. All 100% match their references.
+@gigi — small, curious, brave girl; wavy honey-blonde hair with blunt bangs and one curl on top, grey-blue eyes, rosy cheeks; coral-pink bouclé bomber with dark-brown wavy trim on the sleeves, striped cream-and-brown ribbed collar and cuffs, a dark-brown 'G' stitched on the back; cream pleated skirt, charcoal tights, striped socks, cream Mary Janes; a small flashlight with a warm golden beam in her right hand; clear, calm, playful voice. @bruxa — little grandmotherly witch, silver curly hair, green eyes, a soft knowing smile; felted burgundy wide-brim hat with a curling tip, chunky cable-knit burgundy cardigan with pom buttons, plum felt skirt, taupe suede boots; soft, conspiratorial voice. @fantasma — little ghost of cream linen gauze with a wavy hem and two embroidered black oval eyes; tiny thread of a voice. @lobo — lanky grey wolf, bushy dark brows, brown eyes, cream shirt with rolled sleeves, dark-green cable-knit vest with wooden buttons, brown tweed shorts, bushy tail; deep, eager voice. @zumbi — small, sleepy green zombie, messy teal hair, heavy-lidded eyes; lilac fleece pajamas with cream piping and a stitched elbow patch, mauve shorts; one big checkered purple-and-yellow quilted slipper on his right foot, the other foot bare; slow, puzzled voice. @morcegos — three fluffy plum bats with huge pink-lined ears, cream bellies and heavy-lidded sleepy eyes; one speaks, drowsy. @porta-roxa provides the purple door with its sleepy, snoring doorknob on the top landing. All 100% match their references; do not take the sheets' gray backdrop or panel layout.
 
 FIRST FRAME / LOCATION
 Wide of the top landing, purple door frame right, @gigi arriving from the left, moonlight from frame left, camera on the shadow side.
@@ -171,7 +171,7 @@ FORMAT MODE — timed multishot, cuts only at the stated seconds, the camera doe
 7.0s HARD CUT
 7.0s to 11.0s — 47° @gigi's point of view: her beam throws one giant creature shadow onto the purple wood — claws, ears, wings. She swallows.
 11.0s HARD CUT
-11.0s to 13.0s — 47° same view: one shadow claw reaches up and straightens a pointed hat.
+11.0s to 13.0s — 47° same view: one shadow claw reaches up and straightens a pointed hat with a curling tip.
 13.0s HARD CUT
 13.0s to 15.0s — 29° close on @gigi, locked: only her eyes follow the gesture; a small smile; <click>, she switches the flashlight off. Near darkness.
 15.0s HARD CUT
@@ -188,7 +188,7 @@ LIGHTING
 Cool 8500K moonlight from frame left; warm 3200K flashlight as the only warm source; the giant shadow is the darkest image of the film; then near darkness.
 
 STYLE
-Animated children's picture book come to life: hand-drawn 2D characters with soft colored-pencil texture on every surface — pencil grain on skin, the weave of the mustard bomber, wood grain on the stairs, paper tooth in the night sky. Cool blue-violet moonlit palette against warm golden pools of light, shallow depth of field, slight chromatic aberration at the edges, fine grain, natural motion blur. Friendly round monsters.
+Ultra-detailed 3D animated feature with a handmade textile world, photoreal texture on cartoon performance: bouclé loops, cable knit, felted wool, linen gauze, fluffy fur, pore-level skin, wood grain on the stairs, dust in the moonbeams. Cool blue-violet moonlit palette against warm golden pools of light, shallow depth of field, slight chromatic aberration at the edges, fine grain, natural motion blur. Friendly, soft, round characters.
 
 AUDIO
 On-set sound only: twelve slow clock strikes, tiptoes, held breaths, the flashlight clicks, the group's yelps, the doorknob's click. No music, no score. No subtitles, no on-screen text or graphics.
@@ -203,10 +203,10 @@ Purple door frame right. Exactly twelve strikes, the last at 21.0s on "Bu". @gig
 
 ```
 SCENE CONTEXT
-10-second animated short-film moment, just after midnight, at the purple door on the castle's top landing. The scare made the monsters jump and the door clicked open; behind it is an old photo booth that snaps everyone mid-jump. Intention: warm release and a playful ending. Carry-over: @gigi's flashlight on; @zumbi barefoot on one side, his slipper lost.
+10-second animated short-film moment, just after midnight, at the purple door on the castle's top landing. The scare made the monsters jump and the door clicked open; behind it is an old photo booth that snaps everyone mid-jump. Intention: warm release and a playful ending. Carry-over: @gigi's flashlight on; @zumbi now with both feet bare, his slipper lost.
 
 ACTIVE REFERENCES
-@gigi — small, curious, brave girl; wavy honey-blonde hair with bangs, aqua-blue eyes, mustard bomber jacket with a rocket patch, cream pleated skirt, brown boots, small flashlight in her right hand; clear, calm, playful voice. @bruxa — friendly witch, pointed hat, dark violet dress; soft voice. @lobo — big fluffy wolf; deep eager voice. @porta-roxa provides the purple door. All 100% match their references.
+@gigi — small, curious, brave girl; wavy honey-blonde hair with blunt bangs and one curl on top, grey-blue eyes, rosy cheeks; coral-pink bouclé bomber with dark-brown wavy trim on the sleeves, striped cream-and-brown ribbed collar and cuffs, a dark-brown 'G' stitched on the back; cream pleated skirt, charcoal tights, striped socks, cream Mary Janes; a small flashlight with a warm golden beam in her right hand; clear, calm, playful voice. @bruxa — little grandmotherly witch, silver curly hair, green eyes, a soft knowing smile; felted burgundy wide-brim hat with a curling tip, chunky cable-knit burgundy cardigan with pom buttons, plum felt skirt, taupe suede boots; soft, conspiratorial voice. @lobo — lanky grey wolf, bushy dark brows, brown eyes, cream shirt with rolled sleeves, dark-green cable-knit vest with wooden buttons, brown tweed shorts, bushy tail; deep, eager voice. @porta-roxa provides the purple door. All 100% match their references; do not take the sheets' gray backdrop or panel layout.
 
 FIRST FRAME / LOCATION
 Medium on the purple door swinging open frame right, warm light spilling out over the group, camera on the shadow side.
@@ -230,7 +230,7 @@ LIGHTING
 Warm 3200K photo-booth glow and one white flash against cool 8500K moonlight from frame left; ends in darkness.
 
 STYLE
-Animated children's picture book come to life: hand-drawn 2D characters with soft colored-pencil texture on every surface — pencil grain on skin, the weave of the mustard bomber, wood grain on the stairs, paper tooth in the night sky. Cool blue-violet moonlit palette against warm golden pools of light, shallow depth of field, slight chromatic aberration at the edges, fine grain, natural motion blur. Friendly round monsters.
+Ultra-detailed 3D animated feature with a handmade textile world, photoreal texture on cartoon performance: bouclé loops, cable knit, felted wool, linen gauze, fluffy fur, pore-level skin, wood grain on the stairs, dust in the moonbeams. Cool blue-violet moonlit palette against warm golden pools of light, shallow depth of field, slight chromatic aberration at the edges, fine grain, natural motion blur. Friendly, soft, round characters.
 
 AUDIO
 On-set sound only: door creak, camera flash, the booth's whir, the door closing, a giggle. No music, no score. No subtitles, no on-screen text or graphics.
@@ -245,13 +245,13 @@ Purple door frame right. One speaker at a time. Last frame is black, ready for t
 
 ## Tag Indicator: o que cadastrar no Higgsfield
 
-**Personagens** (character sheet com frente, costas e rosto grande):
-- `@gigi`: jaqueta bomber mostarda com patch de foguete, franja loiro-mel e lanterna.
-- `@bruxa`: chapéu pontudo e vestido roxo-escuro.
-- `@fantasma`: lençol branco com dois furos.
-- `@lobo`: grande e fofo, peito estufado.
-- `@zumbi`: verde-claro e gentil, com o chinelo enorme.
-- `@morcegos`: os três morcegos redondos (pode ser um sheet só).
+**Personagens: ✅ sheets recebidos.** Cadastre cada um com estes nomes de tag (ou me mande os nomes que você usar):
+- `@gigi`: bomber coral de bouclé com "G" nas costas.
+- `@zumbi`: pijama lilás, com um chinelo xadrez num pé e o outro descalço.
+- `@lobo`: colete verde de tricô.
+- `@bruxa`: vovó de chapéu de feltro bordô.
+- `@morcegos`: morcego ameixa de orelhas grandes (um sheet serve para os três).
+- `@fantasma`: gaze de linho cru com olhos bordados.
 
 **Cenários** (um quadro do lugar, sem gente):
 - `@castelo`: exterior, ponte e portão (parte A).
