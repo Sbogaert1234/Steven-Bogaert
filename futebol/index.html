@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Futebol society — pagamentos</title>
+<meta name="claude:search" content="Controle mensal de pagamentos de uma pelada de futebol society. Marque com um toque quem já pagou a mensalidade, registre avulsos por semana e veja quanto já entrou e quanto falta. Lista verde de jogadores no estilo de um gramado, com resumo do mês e botão para copiar a lista de pendentes.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: prático, de vestiário, rápido de usar no celular
+   IDEA: a prancheta do tesoureiro da pelada
+   PICTURE: a própria lista de checks, com placar do mês no topo
+   COLOUR and TYPE: verde gramado, branco, laranja para quem deve; Barlow Condensed
+   LAYOUT: placar, mensalistas, avulsos em grade de semanas */
+:root{color-scheme:light dark;--bg:light-dark(#f4f7f2,#0f1a12);--card:light-dark(#fff,#16241a);--ink:light-dark(#122016,#e8f2ea);--mut:light-dark(#5b6b5f,#9db3a3);--g:#1f8a4c;--gl:light-dark(#d9f2e1,#1d4a2c);--o:#e8742c;--ol:light-dark(#fde5d4,#4a2a16);--ln:light-dark(#dfe7e0,#25372b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.num{font-family:"Barlow Condensed",sans-serif;font-weight:700;line-height:1.05}
+h1{font-size:clamp(30px,5vw,44px);margin:0}h2{font-size:26px;margin:0 0 10px}
+.top{background:var(--g);color:#fff;padding:24px max(5vw,16px) 28px}
+.wrap{max-width:900px;margin:0 auto}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+select,input,button{font:inherit;font-size:16px;min-height:44px;border-radius:10px;border:1px solid var(--ln);background:var(--card);color:var(--ink);padding:0 12px}
+button{cursor:pointer;font-weight:600}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+.top select,.top button{border:0}
+.score{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:18px}
+.score div{background:rgba(255,255,255,.14);border-radius:12px;padding:12px 14px}
+.score .num{font-size:34px;white-space:nowrap}.score small{opacity:.85}
+.meter{height:10px;background:rgba(255,255,255,.25);border-radius:6px;margin-top:14px;overflow:hidden}.meter i{display:block;height:100%;background:#fff;transition:width .4s}
+.band{padding:24px max(5vw,16px)}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
+.p{display:flex;align-items:center;gap:10px;min-height:52px;padding:6px 8px 6px 12px;border-radius:12px;background:var(--ol);border:2px solid transparent;cursor:pointer;user-select:none}
+.p.ok{background:var(--gl)}.p .ck{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid var(--o);display:grid;place-items:center;color:#fff;font-weight:700}
+.p.ok .ck{background:var(--g);border-color:var(--g)}.p.ok .ck::after{content:"✓"}
+.p span{flex:1;font-weight:600}.x{border:0;background:none;min-height:36px;padding:0 8px;color:var(--mut)}
+.add{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}.add input{flex:1 1 180px}
+.go{background:var(--g);color:#fff;border:0}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden}
+th,td{padding:6px;border-bottom:1px solid var(--ln);text-align:center}th:first-child,td:first-child{text-align:left;padding-left:12px;font-weight:600}
+.w{width:44px;height:44px;border-radius:10px;border:2px solid var(--ln);background:none;padding:0}.w.ok{background:var(--g);border-color:var(--g);color:#fff}
+.scroll{overflow-x:auto}.mut{color:var(--mut);font-size:14px}
+.toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;opacity:0;transition:opacity .3s;pointer-events:none}.toast.on{opacity:1}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header class="top"><div class="wrap">
+<h1>Futebol society · 4ª feira</h1>
+<div class="bar"><select id="mes" aria-label="Mês"></select><button id="novo">+ Novo mês</button><button id="copiar">Copiar pendentes</button></div>
+<div class="score" id="score"></div><div class="meter"><i id="meter"></i></div>
+</div></header>
+<main class="wrap">
+<section class="band"><h2>Mensalistas <span class="mut" id="vm"></span></h2>
+<p class="mut">Toque no nome para marcar como pago. Laranja = falta pagar.</p>
+<div class="list" id="mens"></div>
+<form class="add" id="fm"><input id="nm" placeholder="Adicionar mensalista" aria-label="Nome do mensalista"><button class="go">Adicionar</button></form>
+</section>
+<section class="band"><h2>Avulsos <span class="mut" id="va"></span></h2>
+<div class="scroll"><table><thead><tr><th>Nome</th><th>S1</th><th>S2</th><th>S3</th><th>S4</th><th>S5</th><th></th></tr></thead><tbody id="av"></tbody></table></div>
+<form class="add" id="fa"><input id="na" placeholder="Adicionar avulso" aria-label="Nome do avulso"><button class="go">Adicionar</button></form>
+<p class="mut" id="st">Valores: mensal R$ 85 · avulso R$ 25 por jogo. Alterações ficam salvas na página.</p>
+</section>
+</main>
+<div class="toast" id="toast"></div>
+<script type="application/json" id="data">{"pm":85,"pa":25,"meses":{"2026-11":{"mens":{"Allan":1,"Anderson":1,"Caco":1,"Caio":1,"Campão":0,"Cleiton":1,"Denis":1,"Guti":1,"Guilherme":0,"Henrique":1,"João Lucas":1,"Ivonaldo":1,"Joao Pedro":1,"Joarle":1,"Johnatan":1,"Kimio":1,"Kayque":0,"Mini Hulk":1,"Pedro":0,"Raul":1,"Rafael":1,"Roger":1,"Steven":1,"Tomaz":0,"William":1,"Zé":1},"av":[{"n":"Tiaron","w":[1,0,1,0,0]},{"n":"Natã","w":[0,0,0,0,0]},{"n":"Kayque","w":[0,0,0,0,0]},{"n":"Emiliano","w":[0,0,0,0,0]},{"n":"Johnatan","w":[0,0,0,0,0]},{"n":"Caco","w":[1,0,0,0,0]},{"n":"Marrown","w":[1,0,0,0,0]}]}}}</script>
+<script>{
+const TPL=document.documentElement.outerHTML;
+const D=JSON.parse(document.getElementById('data').textContent);
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MN=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+const lab=k=>{const[y,m]=k.split('-');return MN[m-1]+' '+y};
+const brl=v=>'R$ '+v.toLocaleString('pt-BR',{minimumFractionDigits:2});
+let cur=Object.keys(D.meses).sort().pop();
+const M=()=>D.meses[cur];
+let api=null,t=null;
+claude.use('artifact').then(a=>api=a).catch(()=>{});
+function save(){clearTimeout(t);t=setTimeout(async()=>{
+ const json=JSON.stringify(D).replace(/</g,'\\u003c');
+ const html='<!DOCTYPE html>\n'+TPL.replace(/(<script type="application\/json" id="data">)[\s\S]*?(<\/script>)/,(_,a,b)=>a+json+b);
+ if(!api){toast('Somente leitura: não foi possível salvar');return}
+ try{await api.publish(html)}catch(e){toast(e&&/not_/.test(e.code||e.message)?'Você não tem permissão para editar':'Não salvou, tente de novo')}
+},900)}
+function toast(m){const e=$('toast');e.textContent=m;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),2200)}
+function render(){
+ $('mes').innerHTML=Object.keys(D.meses).sort().reverse().map(k=>`<option value="${k}"${k==cur?' selected':''}>${lab(k)}</option>`).join('');
+ const m=M(),names=Object.keys(m.mens).sort((a,b)=>a.localeCompare(b,'pt'));
+ const pagos=names.filter(n=>m.mens[n]).length,jogos=m.av.reduce((s,a)=>s+a.w.filter(Boolean).length,0);
+ const rec=pagos*D.pm+jogos*D.pa,falta=(names.length-pagos)*D.pm;
+ $('score').innerHTML=`<div><div class="num">${brl(rec)}</div><small>arrecadado</small></div><div><div class="num">${brl(falta)}</div><small>falta (mensalistas)</small></div><div><div class="num">${pagos}/${names.length}</div><small>mensalistas pagos</small></div><div><div class="num">${jogos}</div><small>jogos avulsos pagos</small></div>`;
+ $('meter').style.width=(names.length?pagos/names.length*100:0)+'%';
+ $('vm').textContent='· '+brl(D.pm);$('va').textContent='· '+brl(D.pa)+' por jogo';
+ $('mens').innerHTML=names.map(n=>`<div class="p${m.mens[n]?' ok':''}" role="checkbox" tabindex="0" aria-checked="${!!m.mens[n]}" data-n="${esc(n)}"><i class="ck"></i><span>${esc(n)}</span><button class="x" data-del="${esc(n)}" aria-label="Remover ${esc(n)}">×</button></div>`).join('');
+ $('av').innerHTML=m.av.map((a,i)=>`<tr><td>${esc(a.n)}</td>${a.w.map((v,j)=>`<td><button class="w${v?' ok':''}" data-i="${i}" data-j="${j}" aria-label="${esc(a.n)} semana ${j+1}">${v?'✓':''}</button></td>`).join('')}<td><button class="x" data-dav="${i}" aria-label="Remover ${esc(a.n)}">×</button></td></tr>`).join('')||'<tr><td colspan="7" class="mut">Nenhum avulso neste mês</td></tr>';
+}
+function tog(n){M().mens[n]=M().mens[n]?0:1;render();save()}
+$('mens').addEventListener('click',e=>{const d=e.target.closest('[data-del]');if(d){e.stopPropagation();delete M().mens[d.dataset.del];render();save();return}const p=e.target.closest('.p');if(p)tog(p.dataset.n)});
+$('mens').addEventListener('keydown',e=>{const p=e.target.closest('.p');if(p&&(e.key==' '||e.key=='Enter')){e.preventDefault();tog(p.dataset.n)}});
+$('av').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b){const a=M().av[b.dataset.i];a.w[b.dataset.j]=a.w[b.dataset.j]?0:1;render();save();return}const d=e.target.closest('[data-dav]');if(d){M().av.splice(+d.dataset.dav,1);render();save()}});
+$('fm').addEventListener('submit',e=>{e.preventDefault();const n=$('nm').value.trim();if(n&&!(n in M().mens)){M().mens[n]=0;$('nm').value='';render();save()}});
+$('fa').addEventListener('submit',e=>{e.preventDefault();const n=$('na').value.trim();if(n){M().av.push({n,w:[0,0,0,0,0]});$('na').value='';render();save()}});
+$('mes').addEventListener('change',e=>{cur=e.target.value;render()});
+$('novo').addEventListener('click',()=>{const[y,m]=Object.keys(D.meses).sort().pop().split('-').map(Number);const k=m==12?`${y+1}-01`:`${y}-${String(m+1).padStart(2,'0')}`;const last=D.meses[Object.keys(D.meses).sort().pop()];
+ D.meses[k]={mens:Object.fromEntries(Object.keys(last.mens).map(n=>[n,0])),av:last.av.map(a=>({n:a.n,w:[0,0,0,0,0]}))};cur=k;render();save();toast('Mês '+lab(k)+' criado')});
+$('copiar').addEventListener('click',async()=>{const p=Object.keys(M().mens).filter(n=>!M().mens[n]).sort();const txt=`⚽ Pendentes ${lab(cur)} (R$ ${D.pm}):\n`+(p.map(n=>'• '+n).join('\n')||'Ninguém! 🎉');
+ try{await navigator.clipboard.writeText(txt);toast('Lista copiada')}catch{toast('Não foi possível copiar')}});
+render();
+}</script>
+</body></html>
